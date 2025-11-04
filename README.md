@@ -17,7 +17,7 @@
 克隆本仓库并安装所需的依赖项：
 
 ```bash
-git clone https://github.com/your-username/Multimodal-CoT-Builder.git
+git clone https://github.com/DTT-PRO/Multimodal-CoT-Builder.git
 cd Multimodal-CoT-Builder
 pip install -r requirements.txt
 ```

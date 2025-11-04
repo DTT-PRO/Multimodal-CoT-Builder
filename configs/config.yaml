@@ -1,0 +1,33 @@
+# configs/config.yaml
+
+# ----------------- API and Model Configuration -----------------
+# 配置模型调用参数，统一使用 OpenAI API 格式
+openai:
+  api_key: "sk-..."                  # 在此处填入你的 OpenAI API Key
+  base_url: null                     # 如果使用代理或第三方服务，请填写对应的 base_url
+  vision_model: "gpt-4-vision-preview" # 用于处理图像和多模态任务的模型
+  text_model: "gpt-4-turbo-preview"    # 用于处理纯文本任务的模型
+
+# ----------------- Processing Configuration -----------------
+# 配置数据处理流程的参数
+processing:
+  output_dir: "./output_dataset"     # 所有生成文件的输出目录
+  max_retries: 3                     # API 调用失败时的最大重试次数
+  timeout: 300                       # API 调用的超时时间（秒）
+  max_image_tasks_in_parallel: 5     # 并行处理图像任务的最大数量，防止速率超限
+
+# ----------------- Domain-Specific Configuration -----------------
+# (可选) 如果你的任务有特定领域，可以在此定义关键词
+domain:
+  name: "sodium_ion_battery"
+  focus_keywords:
+    - "钠离子电池"
+    - "正极材料"
+    - "层状氧化物"
+    - "电化学性能"
+    - "循环稳定性"
+    - "能量密度"
+    - "sodium-ion"
+    - "cathode"
+    - "layered oxide"
+    - "NASICON"

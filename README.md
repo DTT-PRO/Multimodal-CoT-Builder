@@ -59,21 +59,6 @@ python main.py --mineru-dir /path/to/your/mineru_output_paper1
 - `dataset_alpaca.json`: Alpaca 格式，适用于指令微调。
 - `dataset_cot_raw.json`: 包含所有元数据的原始 CoT 数据，便于进一步分析。
 
-## 🔧 项目结构
-
-```
-Multimodal-CoT-Builder/
-├── main.py                     # 主执行脚本
-├── cot_builder/                # 核心逻辑模块
-│   ├── parser.py               # 解析 MinerU 输出
-│   ├── knowledge_extractor.py  # 调用 LLM 抽取 QA
-│   ├── cot_generator.py        # 整合 QA 数据
-│   └── dataset_formatter.py    # 格式化为标准数据集
-├── configs/
-│   └── config.yaml             # 配置文件
-├── requirements.txt            # Python 依赖
-└── README.md                   # 本说明文件
-```
 
 ## 💡 如何扩展
 

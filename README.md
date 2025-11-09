@@ -35,8 +35,8 @@ cp configs/config.yaml.template configs/config.yaml
 ```yaml
 openai:
   api_key: "sk-YOUR_API_KEY_HERE"
-  # vision_model: "gpt-4-vision-preview" # 可选，默认为此模型
-  # text_model: "gpt-4-turbo-preview"   # 可选，默认为此模型
+  # vision_model:
+  # text_model:  
 ```
 
 ### 3. 准备数据
